@@ -1,0 +1,6 @@
+{
+  "name": "Frontlinie Studio",
+  "description": "Realistische 5-Minuten-Kriegsanimation mit Untertiteln, Gefechtssound und MP4-Download.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
